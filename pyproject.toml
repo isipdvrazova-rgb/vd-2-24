@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "prompt>=0.4.1",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -13,5 +15,18 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["VD_games"]
 
+[dependency-groups]
+dev = [
+    "ruff>=0.15.2",
+]
+
 [project.scripts]
-VD_games = "VD_games.scripts.VD_main:main"
+VD_games = "VD_games.scripts.VD_games:main"
+VD_even = "VD_games.scripts.VD_even:main"
+
+[tool.ruff]
+line-length = 79
+
+[tool.ruff.lint]
+select = ["W", "E", "F", "C", "N", "D"]
+ignore = ["D100", "D101", "D102", "D103", "D104", "D105", "D106", "D107", "D200", "D205", "D212", "D400", "D401", "D415", "N999"]

@@ -23,6 +23,7 @@ dev = [
 [project.scripts]
 VD_games = "VD_games.scripts.VD_games:main"
 VD_even = "VD_games.scripts.VD_even:main"
+VD_gcd = "VD_games.scripts.VD_gcd:main"
 
 [tool.ruff]
 line-length = 79

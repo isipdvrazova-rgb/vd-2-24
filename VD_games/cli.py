@@ -1,7 +1,7 @@
 import prompt
 
 def welcome_user():
-    print("Welcome to the VD-games!")
-    name = prompt.string('May I have your name? ')
-    print(f'Hello, {name}!')
+    print('Добро пожаловать в VD Games!')
+    name = prompt.string('Как тебя зовут? ')
+    print(f'Привет, {name}!')
     return name
